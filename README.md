@@ -2,7 +2,7 @@
 
 A software engineering design project for a mobile platform that connects citizens, city officers, administrators and partner vendors in one system. Citizens report city problems, pay bills and earn **Civic Credits** for helping their city, such as recycling, cleanliness reports and volunteering.
 
-Group project for the Software Engineering course at American International University-Bangladesh (AIUB), Fall 2025-26. This project covers **requirements, design, UI wireframes, Git workflow and testing**. It's a design project, so there's no working app code.
+Group project for the Software Engineering course at American International University-Bangladesh (AIUB). This project covers **requirements, design, UI wireframes, Git workflow and testing**. It's a design project, so there's no working app code.
 
 ![All app screens](wireframes/all-screens.png)
 
@@ -37,6 +37,7 @@ Other features include automatic escalation when deadlines are missed, OTP verif
 | ![Use case diagram](diagrams/use-case-diagram.png) | ![Agile-Scrum](diagrams/agile-scrum.png) |
 
 ## My part
+-I was the group leader. I coordinated the team, divided the work and kept the project on track through each stage.
 - Wrote and committed software design documentation in the team repository.
 - Designed and ran test cases for registration, sign-in and the citizen dashboard (TC_AUTH_01, TC_AUTH_02 and TC_DASH_03).
 <!-- Add anything else you did, for example which wireframes you designed. -->
