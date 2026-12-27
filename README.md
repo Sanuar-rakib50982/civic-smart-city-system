@@ -37,7 +37,7 @@ Other features include automatic escalation when deadlines are missed, OTP verif
 | ![Use case diagram](diagrams/use-case-diagram.png) | ![Agile-Scrum](diagrams/agile-scrum.png) |
 
 ## My part
--I was the group leader. I coordinated the team, divided the work and kept the project on track through each stage.
+I was the group leader. I coordinated the team, divided the work and kept the project on track through each stage.
 - Wrote and committed software design documentation in the team repository.
 - Designed and ran test cases for registration, sign-in and the citizen dashboard (TC_AUTH_01, TC_AUTH_02 and TC_DASH_03).
 <!-- Add anything else you did, for example which wireframes you designed. -->
